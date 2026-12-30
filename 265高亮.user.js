@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         265高亮
 // @namespace    https://github.com/superszy
-// @version      1.2.2
-// @description  高亮显示 x265、HEVC、ELiTE、MeGusta、AV1
+// @version      1.2.3
+// @description  高亮显示 265、HEVC、ELiTE、MeGusta、AV1
 // @author       superszy
 // @include      https://*piratebay*/search*
 // @grant        none
@@ -15,7 +15,7 @@
 
   // 需要高亮的关键词及其对应样式
   const keywords = [
-    { text: 'x265',  bgColor: '#fff176', textColor: '#333', label: 'x265' },
+    { text: '265',  bgColor: '#fff176', textColor: '#333', label: '265' },
     { text: 'HEVC',  bgColor: '#ff8a65', textColor: '#fff', label: 'HEVC' },
     { text: 'ELiTE', bgColor: '#81c784', textColor: '#fff', label: 'ELiTE' },
     { text: 'MeGusta', bgColor: '#64b5f6', textColor: '#fff', label: 'MeGusta' },
